@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # WorkForge
 
 WorkForge is an integrated workforce, production, and operations management system for manufacturing and workplace environments.
@@ -47,3 +48,7 @@ The frontend starts at the URL printed by Vite (normally `http://localhost:5173`
 - `database/` — Reserved for future schema and seed scripts
 - `docs/` — Requirements, architecture, API, workflow, and UI documentation
 - `infrastructure/` — Reserved for Docker, Nginx, and deployment assets
+=======
+# demoREW
+Just for the team mates for the sharing purpose
+>>>>>>> 9efbb3e443af18209fe59db69fcf5a3ef88015c8
