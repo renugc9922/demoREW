@@ -1,0 +1,4 @@
+import { Navigate, Route } from 'react-router'
+import { EmployeeLayout } from '../layouts/EmployeeLayout'
+import { EmployeeDashboard, MyTasks, MyAttendance, ApplyLeave, MySalary, MyProfile, Notifications, WorkHistory } from '../pages/employee/EmployeePages'
+export function EmployeeRoutes(){return <Route path="/employee" element={<EmployeeLayout/>}><Route index element={<Navigate to="dashboard" replace/>}/><Route path="dashboard" element={<EmployeeDashboard/>}/><Route path="tasks" element={<MyTasks/>}/><Route path="attendance" element={<MyAttendance/>}/><Route path="leave" element={<ApplyLeave/>}/><Route path="salary" element={<MySalary/>}/><Route path="profile" element={<MyProfile/>}/><Route path="notifications" element={<Notifications/>}/><Route path="history" element={<WorkHistory/>}/></Route>}
